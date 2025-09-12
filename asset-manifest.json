@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/developerFolio/static/css/main.220ba088.css",
+    "main.js": "/developerFolio/static/js/main.4a29033a.js",
+    "static/css/487.bb8b481b.chunk.css": "/developerFolio/static/css/487.bb8b481b.chunk.css",
+    "static/js/487.7ae187c0.chunk.js": "/developerFolio/static/js/487.7ae187c0.chunk.js",
+    "static/css/990.c6a7ee28.chunk.css": "/developerFolio/static/css/990.c6a7ee28.chunk.css",
+    "static/js/990.567a0b93.chunk.js": "/developerFolio/static/js/990.567a0b93.chunk.js",
+    "static/media/ahmed khaled pic.png": "/developerFolio/static/media/ahmed khaled pic.1f5318ebc88188a45c34.png",
+    "static/media/Montserrat-Regular.ttf": "/developerFolio/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
+    "static/media/Agustina.woff": "/developerFolio/static/media/Agustina.eb0c59dda4cc308cba96.woff",
+    "static/media/contactMailDark.png": "/developerFolio/static/media/contactMailDark.c0924c8f3a7523cd0e23.png",
+    "static/media/developerActivity.png": "/developerFolio/static/media/developerActivity.97e2a4a7df27a148366f.png",
+    "static/media/midbank.png": "/developerFolio/static/media/midbank.6b73285dd55320f0d7ee.png",
+    "static/media/googleAssistantLogo.webp": "/developerFolio/static/media/googleAssistantLogo.f720c71652579588524a.webp",
+    "static/media/codeInLogo.webp": "/developerFolio/static/media/codeInLogo.e41a71d512efeda2a55c.webp",
+    "static/media/skill.svg": "/developerFolio/static/media/skill.35a147662ab0a1d15e579690446e0258.svg",
+    "static/media/resume.pdf": "/developerFolio/static/media/resume.f0f733dd3cd732b39262.pdf",
+    "static/media/pwaLogo.webp": "/developerFolio/static/media/pwaLogo.8bf2293da0ca66249e37.webp",
+    "index.html": "/developerFolio/index.html",
+    "static/media/talksCardBack.svg": "/developerFolio/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
+    "main.220ba088.css.map": "/developerFolio/static/css/main.220ba088.css.map",
+    "main.4a29033a.js.map": "/developerFolio/static/js/main.4a29033a.js.map",
+    "487.bb8b481b.chunk.css.map": "/developerFolio/static/css/487.bb8b481b.chunk.css.map",
+    "487.7ae187c0.chunk.js.map": "/developerFolio/static/js/487.7ae187c0.chunk.js.map",
+    "990.c6a7ee28.chunk.css.map": "/developerFolio/static/css/990.c6a7ee28.chunk.css.map",
+    "990.567a0b93.chunk.js.map": "/developerFolio/static/js/990.567a0b93.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.220ba088.css",
+    "static/js/main.4a29033a.js"
+  ]
+}
