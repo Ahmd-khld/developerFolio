@@ -16,14 +16,14 @@ const splashScreen = {
 // Summary And Greeting Section
 
 const illustration = {
-  animated: true // Set to false to use static SVG
+  animated: false // Set to false to use static SVG
 };
 
 const greeting = {
-  username: "Ahmed Hesham",
+  username: "Ahmed Khaled",
   title: "Hi, I'm Ahmed",
   subTitle: emoji(
-    "I'm a 3rd-year Computer Science student at Sadat Academy with a passion for DevOps, backend development, and all things cloud. I'm driven by the challenge of building efficient systems and deploying scalable applications."
+    "I bring a solid foundation in cybersecurity, backed by Security+ certification and hands-on skills in Python, network implementation, Red Hat administration, and ethical hacking through Mahara Tech. My practical training as a SOC Tier 1 analyst at We Innovate gave me direct experience with SIEM tools like IBM QRadar and ElasticSearch, where I investigated alerts and contributed to incident response planning. Beyond my technical skills, I offer a proactive mindset, eagerness to learn, and the determination to help organizations strengthen their defenses against modern threats."
   ),
   resumeLink:
     "", // Set to empty to hide the button
@@ -33,11 +33,11 @@ const greeting = {
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "https://github.com/ahmedhesham301",
-  linkedin: "https://www.linkedin.com/in/ahmed-hesham0/",
-  gmail: "ahmed.hesham.farag@gmail.com",
+  github: "https://github.com/Ahmd-khld",
+  linkedin: "https://www.linkedin.com/in/ahmedkhaled28/",
+  gmail: "ahmedkhaled12555@gmail.com",
   //gitlab: "https://gitlab.com/saadpasta",
-  facebook: "https://www.facebook.com/ahmed.hesham.farag",
+  facebook: "https://www.facebook.com/ahmed.khaled.960732",
   //medium: "https://medium.com/@saadpasta",
   //stackoverflow: "https://stackoverflow.com/users/10422806/saad-pasta",
   // Instagram, Twitter and Kaggle are also supported in the links!
@@ -58,14 +58,6 @@ https://fontawesome.com/icons?d=gallery */
 
   softwareSkills: [
     {
-      skillName: "aws",
-      fontAwesomeClassname: "fab fa-aws"
-    },
-    {
-      skillName: "docker",
-      fontAwesomeClassname: "fab fa-docker"
-    },
-    {
       skillName: "python",
       fontAwesomeClassname: "fab fa-python"
     },
@@ -74,37 +66,29 @@ https://fontawesome.com/icons?d=gallery */
       fontAwesomeClassname: "fab fa-git-alt"
     },
     {
-      skillName: "html",
-      fontAwesomeClassname: "fab fa-html5"
+      skillName: "debian",
+      fontAwesomeClassname: "fab fa-linux"
     },
     {
-      skillName: "css",
-      fontAwesomeClassname: "fab fa-css3-alt"
+      skillName: "redhat",
+      fontAwesomeClassname: "fab fa-redhat"
     },
     {
-      skillName: "java",
-      fontAwesomeClassname: "fab fa-java"
+      skillName: "networks configration",
+      fontAwesomeClassname: "fas fa-server"
     },
     {
-      skillName: "golang",
-      image: require("./assets/images/golang.png")
+      skillName: "fortigate",
+      image: require("./assets/images/fortigate.png")
     },
     {
-      skillName: "jenkins",
-      fontAwesomeClassname: "fab fa-jenkins"
+      skillName: "wireshark",
+      image: require("./assets/images/wireshark.png")
     },
-    {
-      skillName: "terraform",
-      image: require("./assets/images/terraform_logo.png")
-    },
-    {
-      skillName: "ansbile",
-      image: require("./assets/images/ansible_logo.png")
-    },
-    {
-      skillName: "kubernetes",
-      image: require("./assets/images/kubernetes.png")
-    },
+    // {
+    //   skillName: "golang",
+    //   image: require("./assets/images/golang.png")
+    // },
   ],
   display: true // Set false to hide this section, defaults to true
 };
@@ -152,10 +136,18 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
-      role: "DevOps intern",
-      company: "Orange Digital Center",
-      companylogo: require("./assets/images/Orange_logo.png"),
-      date: "January 2025 – february 2025",
+      role: "soc tier 1 intern",
+      company: "MID bank",
+      companylogo: require("./assets/images/midbank.png"),
+      date: "auguest 2025 – september 2025",
+      desc: "",
+      descBullets: []
+    },
+    {
+      role: "SOC engineer intern",
+      company: "WE innovate",
+      companylogo: require("./assets/images/we innovate.jpg"),
+      date: "auguest 2024 – september 2024",
       desc: "",
       descBullets: []
     }
@@ -173,34 +165,34 @@ const openSource = {
 // Some big projects you have worked on
 
 const bigProjects = {
-  title: "Big Projects",
+  title: "Projects",
   subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
   projects: [
     {
-      image: require("./assets/images/saayaHealthLogo.webp"),
-      projectName: "Saayahealth",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      image: require("./assets/images/we innovate.jpg"),
+      projectName: "",
+      projectDesc: "",
       footerLink: [
         {
-          name: "Visit Website",
-          url: "https://ahmeddev.net"
+          name: "",
+          url: ""
         }
         //  you can add extra buttons here.
       ]
     },
-    {
-      image: require("./assets/images/nextuLogo.webp"),
-      projectName: "Nextu",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "http://nextu.se/"
-        }
-      ]
-    }
+    // {
+    //   image: require("./assets/images/nextuLogo.webp"),
+    //   projectName: "Nextu",
+    //   projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+    //   footerLink: [
+    //     {
+    //       name: "Visit Website",
+    //       url: "http://nextu.se/"
+    //     }
+    //   ]
+    // }
   ],
-  display: false // Set false to hide this section, defaults to true
+  display: true // Set false to hide this section, defaults to true
 };
 
 // Achievement Section
@@ -334,7 +326,7 @@ const contactInfo = {
   subtitle:
     "",
   number: "",
-  email_address: "ahmed.hesham.farag@gmail.com"
+  email_address: "ahmedkhaled12555@gmail.com"
 };
 
 // Twitter Section
